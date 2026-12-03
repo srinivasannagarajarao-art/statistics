@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pydantic>=2
+pyyaml
+datasketch
+pyarrow
+tabulate
+jupyterlab
+boto3
+# optional, for real NER on names in notebook 06:
+# presidio-analyzer
+# (then: python -m spacy download en_core_web_lg)
